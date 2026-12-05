@@ -4,7 +4,7 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>0.28.0</Version>
+    <Version>0.31.0</Version>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Description>Used when testing web apps created with Coder.LowCode.Blazor with Selenium.</Description>
     <PackageProjectUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.SeleniumDrivers</PackageProjectUrl>
@@ -12,6 +12,9 @@
     <PackageTags>Codeer.LowCode.Blazor;Selenium</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
+    <PackageReleaseNotes>
+- Fixed DateDriver.Edit(year, month) not updating the year when the same input is edited again while it still has focus (the field is now blurred and re-focused before typing).
+    </PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

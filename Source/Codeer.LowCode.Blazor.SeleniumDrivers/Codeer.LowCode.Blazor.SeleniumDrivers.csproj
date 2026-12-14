@@ -4,21 +4,23 @@
     <TargetFramework>net8.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>0.31.0</Version>
+    <Version>0.32.0</Version>
+    <PackageIcon>IconNuget.png</PackageIcon>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-    <Description>Used when testing web apps created with Coder.LowCode.Blazor with Selenium.</Description>
+    <Description>Used when testing web apps created with Elaphos with Selenium.</Description>
     <PackageProjectUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.SeleniumDrivers</PackageProjectUrl>
     <RepositoryUrl>https://github.com/Codeer-Software/Codeer.LowCode.Blazor.SeleniumDrivers</RepositoryUrl>
-    <PackageTags>Codeer.LowCode.Blazor;Selenium</PackageTags>
+    <PackageTags>Codeer.LowCode.Blazor;Selenium;Elaphos</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-    <PackageReleaseNotes>
-- Fixed DateDriver.Edit(year, month) not updating the year when the same input is edited again while it still has focus (the field is now blurred and re-focused before typing).
-    </PackageReleaseNotes>
+    <PackageReleaseNotes>Rebranded as Elaphos (package IDs and namespaces are unchanged).</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Selenium.StandardControls" Version="0.61.0" />
   </ItemGroup>
   
+  <ItemGroup>
+    <None Include="..\..\IconNuget.png" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
 </Project>
